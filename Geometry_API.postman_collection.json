@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "Geometry gRPC + Express API",
+    "_postman_id": "c2f99c45-1a4a-4d4e-bc1a-4eacabc4f5b1",
+    "description": "Collection untuk menguji server Express + gRPC Worker Threads.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Hitung Luas Persegi",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"bentuk\": \"persegi\",\n  \"params\": {\n    \"sisi\": 5\n  }\n}"
+        },
+        "url": { "raw": "http://localhost:3000/geometry", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["geometry"] }
+      },
+      "response": []
+    },
+    {
+      "name": "Hitung Luas Persegi Panjang",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"bentuk\": \"persegi panjang\",\n  \"params\": {\n    \"panjang\": 8,\n    \"lebar\": 4\n  }\n}"
+        },
+        "url": { "raw": "http://localhost:3000/geometry", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["geometry"] }
+      },
+      "response": []
+    },
+    {
+      "name": "Hitung Luas Segitiga",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"bentuk\": \"segitiga\",\n  \"params\": {\n    \"alas\": 10,\n    \"tinggi\": 6\n  }\n}"
+        },
+        "url": { "raw": "http://localhost:3000/geometry", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["geometry"] }
+      },
+      "response": []
+    },
+    {
+      "name": "Hitung Luas Lingkaran",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"bentuk\": \"lingkaran\",\n  \"params\": {\n    \"jari_jari\": 7\n  }\n}"
+        },
+        "url": { "raw": "http://localhost:3000/geometry", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["geometry"] }
+      },
+      "response": []
+    }
+  ]
+}

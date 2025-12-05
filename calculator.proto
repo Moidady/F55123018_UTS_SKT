@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package bangunDatar;
+
+service HitungService {
+  rpc LuasPersegi (PersegiRequest) returns (LuasResponse);
+  rpc LuasPersegiPanjang (PersegiPanjangRequest) returns (LuasResponse);
+  rpc LuasSegitiga (SegitigaRequest) returns (LuasResponse);
+  rpc LuasLingkaran (LingkaranRequest) returns (LuasResponse);
+}
+
+message PersegiRequest {
+  double sisi = 1;
+}
+
+message PersegiPanjangRequest {
+  double panjang = 1;
+  double lebar = 2;
+}
+
+message SegitigaRequest {
+  double alas = 1;
+  double tinggi = 2;
+}
+
+message LingkaranRequest {
+  double jari_jari = 1;
+}
+
+message LuasResponse {
+  double hasil = 1;
+}
